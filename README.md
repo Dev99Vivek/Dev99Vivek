@@ -12,7 +12,7 @@
 
 | Project | Overview |
 |---|---|
-| [VOID](https://github.com/Dev99Vivek/VOID) | Android productivity and focus application |
+| [ZENITH](https://github.com/Dev99Vivek/Zenith) | Native Android focus and productivity app built with Kotlin and Jetpack Compose |\n| [VOID](https://github.com/Dev99Vivek/VOID) | Custom Termux developer launcher and terminal workspace |
 | [SHADOW](https://github.com/Dev99Vivek/Ai-voice) | AI-assistant workspace with web and mobile components |
 | [Music Player](https://github.com/Dev99Vivek/Music-Player) | Music player built with Expo and React Native |
 | [Gemini Chat Assistant](https://github.com/Dev99Vivek/AI) | React chatbot using a server-side Gemini API endpoint |
